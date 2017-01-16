@@ -1,5 +1,3 @@
-# Summary
-
 ## Overview
 * [Basic Example](basic-example.md)
 * [Installation](installation.md)
